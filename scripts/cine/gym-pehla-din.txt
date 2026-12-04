@@ -1,0 +1,38 @@
+HOOK: Gym ka pehla din 💪😭
+CAST: L = college_boy patla glasses tshirt yellow curly, T = gym_bro moustache tshirt black mota
+SCENE: gym
+MUSIC: comedy
+CAM: push L 1.5 1.2
+L (excited, flex, sparkle): Bhai, ek mahine me body chahiye. Cousin ki shaadi hai! | भाई, एक महीने में बॉडी चाहिए। कज़िन की शादी है!
+CAM: whip T
+T (smug, arms_crossed): Ho jayegi. Pehle pachaas jumping jacks. | हो जाएगी। पहले पचास जंपिंग जैक्स।
+CUT wide
+L -> jumping_jacks determined
+CAM: snap L
+L (dizzy, sweat, shake): Bhai... teen hue... aankhon ke aage shaadi ka khana dikh raha hai. | भाई... तीन हुए... आँखों के आगे शादी का खाना दिख रहा है।
+CUT close T
+T (shout, point, anger): Uth! Ab bees pushup! | उठ! अब बीस पुशअप!
+CUT
+L -> pushup determined
+L -> fall dead slowmo cartoon_fall
+CUT close L
+L (sit_floor, cry, tears_spray): Pushup nahi ho raha bhai, main floor ko gale laga raha hoon. | पुशअप नहीं हो रहा भाई, मैं फ़्लोर को गले लगा रहा हूँ।
+CAM: whip T
+T -> facepalm bored
+CUT two_shot
+T (evil, dumbbell): Aakhri kaam. Bas ye paanch kilo utha. | आख़िरी काम। बस ये पाँच किलो उठा।
+L -> lift_weights nervous heartbeat
+L -> fall shock thud
+CAM: snap L
+L (relaxed, selfie): Ruko bhai, pehle ek photo. | रुको भाई, पहले एक फ़ोटो।
+INSTA: lallan_fitness | 3 | Day 1 done 💪 No pain no gain 🔥 | 🏋️
+CUT ots L
+T (shock, close, vine_boom): Tune kiya kya hai?! | तूने किया क्या है?!
+CUT close L
+L (swag, collar_up): Bhai, gym me body baad me banti hai. Pehle post banti hai. | भाई, जिम में बॉडी बाद में बनती है। पहले पोस्ट बनती है।
+CUT wide
+T (look_around, shy): Achha sun... mujhe bhi tag kar dena. | अच्छा सुन... मुझे भी टैग कर देना।
+L -> high_five laugh ta_da
+COVER: GYM DAY 1 😭
+CAPTION: Gym join kiya, body aayi na aayi, story zaroor aayi 💪😂 Tag karo us dost ko jo sirf selfie ke liye gym jata hai!
+HASHTAGS: #gymfunny #desicomedy #cartoonreels #hindicomedy #gymlife
